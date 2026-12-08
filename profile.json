@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "login": "benji-at",
+  "seed": "#C2AED5",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "stack",
+    "projects"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "benji.exe",
+    "subtitle": "I build indie games :>",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Minsk, Belarus"
+      },
+      {
+        "icon": "code",
+        "label": "Unity · C#"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Gamedesigner"
+      },
+      {
+        "icon": "camera",
+        "label": "I ♥︎ photography"
+      },
+      {
+        "icon": "palette",
+        "label": "Into Material Design (Obviously)"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "pixel-garden",
+      "tiny-weather",
+      "echo-bot",
+      "dotfiles"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "MTWTFSS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:youtube",
+        "url": "https://www.youtube.com/@benjidotexe"
+      },
+      {
+        "icon": "brand:bluesky",
+        "url": "https://bsky.app/profile/benjidotexe.bsky.social"
+      },
+      {
+        "icon": "brand:steam",
+        "url": "https://store.steampowered.com/developer/benjiexe"
+      },
+      {
+        "icon": "public",
+        "url": "https://benjifunhomelab.xyz"
+      }
+    ],
+    "variant": "chip",
+    "fill": "filled",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My blog",
+        "url": "https://benjifunhomelab.xyz",
+        "style": "filled"
+      }
+    ]
+  }
+}
